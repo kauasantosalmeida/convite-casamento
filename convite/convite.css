@@ -1,0 +1,1269 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --creme: #f6f0e5;
+    --dourado: #a98a50;
+    --dourado-claro: #d0b77f;
+    --marrom: #855329;
+    --texto: #a39782;
+}
+
+body {
+    min-height: 100vh;
+    background: #e9dfd0;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+
+/* =====================================
+   PÁGINA
+===================================== */
+
+.pagina {
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 24px 15px;
+}
+
+
+/* =====================================
+   CONVITE PRINCIPAL
+===================================== */
+
+.convite {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    min-height: 1450px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #fffdf7 0%,
+            #f7f0e4 75%,
+            #eee4d5 100%
+        );
+
+    box-shadow: 0 15px 45px #6d59452b;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 45px 35px 0;
+}
+
+
+/* =====================================
+   MOLDURAS SUPERIOR E INFERIOR
+===================================== */
+
+/* =====================================
+   MOLDURAS SUPERIOR E INFERIOR
+===================================== */
+
+.ornamento-superior,
+.ornamento-inferior {
+    display: block;
+
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+
+    object-fit: contain;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ornamento-superior {
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.ornamento-inferior {
+    transform: rotate(180deg);
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.cabecalho {
+    width: 100%;
+    min-height: 360px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+.detalhe-superior {
+    height: 65px;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+
+    padding-top: 10px;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--dourado);
+}
+
+/* Moldura dos nomes */
+
+.moldura-nomes {
+    display: block;
+    width: min(100%, 430px);
+    height: auto;
+    object-fit: contain;
+}
+
+/* Nomes dos noivos */
+
+.cabecalho h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    z-index: 2;
+
+    width: 85%;
+    margin: 0;
+
+    text-align: center;
+
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(3rem, 8vw, 5rem);
+    font-weight: normal;
+    line-height: 1.15;
+
+    color: var(--dourado);
+}
+
+.cabecalho h1 span {
+    display: block;
+
+    font-family: 'Great Vibes', cursive;
+    font-size: 34px;
+    line-height: 1.1;
+}
+
+
+/* =====================================
+   MENSAGEM
+===================================== */
+
+.mensagem {
+    width: 100%;
+    margin-top: 32px;
+
+    text-align: center;
+
+    color: var(--texto);
+
+    font-size: 17px;
+    line-height: 1.65;
+    letter-spacing: 1.15px;
+}
+
+.mensagem p {
+    margin-bottom: 7px;
+}
+
+.versiculo {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.mensagem-especial {
+    margin-top: 25px;
+}
+
+
+/* =====================================
+   DATA DO CASAMENTO
+===================================== */
+
+.data-casamento {
+    width: 100%;
+    margin-top: 38px;
+    text-align: center;
+}
+
+.ornamento-data {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    color: var(--dourado);
+    height: 23px;
+}
+
+.ornamento-data span {
+    font-size: 23px;
+}
+
+.ornamento-data b {
+    font-size: 18px;
+    color: var(--marrom);
+}
+
+.ornamento-invertido {
+    transform: rotate(180deg);
+}
+
+.data {
+    width: 100%;
+
+    background: #ad8449;
+    color: #fffaf0;
+
+    padding: 7px 5px;
+
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.horario {
+    margin-top: 24px;
+
+    font-size: 18px;
+    letter-spacing: 1.5px;
+
+    color: var(--dourado);
+}
+
+
+/* =====================================
+   LOCAL DA CERIMÔNIA
+===================================== */
+
+.local-cerimonia {
+    width: 100%;
+
+    text-align: center;
+
+    margin-top: 27px;
+    padding: 10px 0;
+
+    border-top: 1px solid #ded6c7;
+    border-bottom: 1px solid #ded6c7;
+
+    color: var(--texto);
+    letter-spacing: 2px;
+}
+
+.local-cerimonia p {
+    font-size: 17px;
+}
+
+.local-cerimonia h2 {
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 3px;
+}
+
+
+
+/* =====================================
+   INFORMAÇÕES DA RECEPÇÃO
+===================================== */
+
+.informacao-recepcao {
+    width: 100%;
+    margin-top: 17px;
+    text-align: center;
+
+    color: var(--texto);
+    letter-spacing: 1px;
+}
+
+/* AVISO PRINCIPAL */
+
+.aviso-recepcao {
+    width: 100%;
+
+    padding: 10px 0;
+
+    border-top: 1px solid #ded6c7;
+
+    font-size: 12px;
+    line-height: 1.7;
+    letter-spacing: 1.5px;
+}
+
+/* DETALHES DA RECEPÇÃO */
+
+.detalhes-recepcao {
+    margin-top: 12px;
+
+    font-size: 15px;
+    line-height: 1.8;
+    letter-spacing: 1.1px;
+
+    color: var(--texto);
+}
+
+/* AJUSTE PARA CELULARES */
+
+@media (max-width: 480px) {
+
+    .aviso-recepcao {
+        font-size: 12px;
+    }
+
+    .detalhes-recepcao {
+        font-size: 10px;
+        line-height: 1.75;
+    }
+
+}
+
+
+
+/* =====================================
+   BOTÕES INTERATIVOS
+===================================== */
+
+.interacoes {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.titulo-interacoes {
+    text-align: center;
+
+    font-size: 11px;
+    letter-spacing: 2px;
+
+    color: var(--texto);
+
+    margin-bottom: 20px;
+}
+
+.item-interacao {
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    width: 100%;
+    min-height: 53px;
+
+    margin-bottom: 17px;
+
+    text-decoration: none;
+    color: var(--dourado);
+
+    position: relative;
+    overflow: hidden;
+
+    -webkit-tap-highlight-color: transparent;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.icone {
+    width: 53px;
+    height: 53px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ad8449;
+
+    transition: transform 0.3s ease;
+}
+
+.icone svg {
+    width: 25px;
+    height: 25px;
+
+    fill: none;
+    stroke: #fffaf0;
+
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.texto-interacao {
+    flex: 1;
+
+    font-size: 16px;
+    letter-spacing: 1px;
+
+    border-bottom: 1px solid #b8a581;
+
+    padding-bottom: 5px;
+
+    text-align: left;
+}
+
+.inverter .texto-interacao {
+    text-align: right;
+}
+
+/* Resposta ao toque */
+
+.item-interacao:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 8px rgba(174, 130, 45, 0.18);
+}
+
+.item-interacao:active .icone {
+    transform: scale(0.94);
+}
+
+/* Efeitos de mouse apenas em computadores */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .item-interacao:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(174, 130, 45, 0.20);
+    }
+
+    .item-interacao:hover .icone {
+        transform: scale(1.08);
+    }
+
+}
+
+
+/* =====================================
+   CONTAGEM REGRESSIVA
+===================================== */
+
+.contagem {
+    width: 100%;
+
+    margin-top: 28px;
+
+    text-align: center;
+    color: var(--dourado);
+}
+
+.titulo-contagem {
+    font-size: 15px;
+    letter-spacing: 3px;
+
+    margin-bottom: 8px;
+}
+
+.contador {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 17px;
+}
+
+.unidade {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.unidade strong {
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.unidade span {
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+
+/* =====================================
+   RODAPÉ DO CONVITE
+===================================== */
+
+.rodape {
+    width: 100%;
+    min-height: auto;
+    margin: 35px auto 15px;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: transparent;
+}
+
+.rodape h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 43px;
+    font-weight: normal;
+    line-height: 1.25;
+    text-align: center;
+    color: var(--dourado);
+}
+.rodape h2 {
+    font-family: 'Great Vibes', cursive;
+
+    font-size: 43px;
+    font-weight: normal;
+    line-height: 1.25;
+
+    text-align: center;
+
+    color: var(--dourado);
+
+    position: relative;
+    z-index: 2;
+
+    margin-bottom: 15px;
+}
+
+/* Remove a antiga decoração de flores */
+
+.flores-decoracao {
+    display: none;
+}
+
+
+/* =====================================
+   POP-UPS DE LOCALIZAÇÃO
+===================================== */
+
+.modal-local {
+    position: fixed;
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px;
+
+    background: rgba(50, 39, 25, 0.68);
+
+    overflow-y: auto;
+
+    /* Animação de abertura e fechamento */
+
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+
+    transition:
+        opacity 0.35s ease,
+        visibility 0.35s ease;
+}
+
+.modal-local.ativo {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Conteúdo do pop-up */
+
+.conteudo-modal {
+    width: 100%;
+    max-width: 430px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #fffdf7 0%,
+            #f7f0e4 75%,
+            #eee4d5 100%
+        );
+
+    border: 2px solid #c3a66e;
+    border-radius: 9px;
+
+    padding: 30px 25px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 40px #00000035;
+
+    opacity: 0;
+    transform: translateY(28px) scale(0.96);
+
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-local.ativo .conteudo-modal {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+/* Título */
+
+.conteudo-modal h2 {
+    font-family: 'Great Vibes', cursive;
+
+    font-size: 43px;
+    font-weight: normal;
+
+    color: var(--dourado);
+
+    margin-bottom: 8px;
+}
+
+/* Nome do estabelecimento */
+
+.nome-estabelecimento {
+    font-size: 13px;
+    letter-spacing: 2px;
+    line-height: 1.6;
+
+    color: var(--texto);
+
+    margin-bottom: 22px;
+}
+
+
+/* =====================================
+   MAPA RESPONSIVO
+===================================== */
+
+.mapa {
+    position: relative;
+    display: block;
+
+    width: 100%;
+    height: 310px;
+
+    overflow: hidden;
+
+    border: 3px solid #b18b4f;
+    border-radius: 12px;
+
+    background: #f7f0e4;
+
+    box-shadow: 0 5px 15px #6d594525;
+}
+
+.mapa iframe {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    border: 0;
+}
+
+/* =====================================
+   ENDEREÇO DO LOCAL
+===================================== */
+
+.endereco-modal {
+    margin-top: 18px;
+
+    font-size: 13px;
+    line-height: 1.7;
+    letter-spacing: 1px;
+
+    color: var(--texto);
+
+    text-align: center;
+}
+
+/* =====================================
+   AJUSTES PARA CELULARES
+===================================== */
+
+@media (max-width: 480px) {
+
+    .mapa {
+        height: 280px;
+        border-width: 2px;
+        border-radius: 10px;
+    }
+
+}
+
+/* =====================================
+   TELAS MUITO PEQUENAS
+===================================== */
+
+@media (max-width: 360px) {
+
+    .mapa {
+        height: 250px;
+    }
+
+}
+
+
+/* Botão como chegar */
+
+.botao-rota {
+    display: block;
+    width: 100%;
+
+    margin-top: 17px;
+    padding: 13px;
+
+    background: transparent;
+
+    border: 1px solid #b18b4f;
+    border-radius: 5px;
+
+    color: var(--dourado);
+    text-decoration: none;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease;
+}
+
+.botao-rota:active {
+    transform: scale(0.97);
+}
+
+/* Botão voltar */
+
+.botao-voltar {
+    width: 100%;
+
+    margin-top: 13px;
+    padding: 15px 10px;
+
+    background: #ad8449;
+
+    border: none;
+    border-radius: 5px;
+
+    color: #fffaf0;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.botao-voltar:active {
+    transform: scale(0.96);
+}
+
+/* Efeitos de mouse */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .botao-rota:hover {
+        background: #f0e5d2;
+    }
+
+    .botao-voltar:hover {
+        background: #8f6938;
+        transform: translateY(-3px);
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    }
+
+}
+
+
+/* =====================================
+   FORMULÁRIO DE CONFIRMAÇÃO
+===================================== */
+
+#form-presenca {
+    width: 100%;
+    text-align: left;
+}
+
+.campo-formulario {
+    width: 100%;
+    margin-bottom: 17px;
+}
+
+.campo-formulario label {
+    display: block;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    color: #776b59;
+
+    margin-bottom: 7px;
+}
+
+.campo-formulario input,
+.campo-formulario select {
+    width: 100%;
+    min-height: 57px;
+
+    padding: 12px;
+
+    border: 1px solid #b8a581;
+    border-radius: 8px;
+
+    background: #fffefa;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+
+    color: #756b5c;
+
+    outline: none;
+}
+
+.campo-formulario input:focus,
+.campo-formulario select:focus {
+    border-color: #ad8449;
+    box-shadow: 0 0 0 2px #ad844925;
+}
+
+/* Botão enviar */
+
+.botao-enviar {
+    margin-top: 8px;
+}
+
+.botao-enviar:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+/* Botão cancelar */
+
+.botao-cancelar {
+    width: 100%;
+
+    padding: 15px;
+
+    background: #929292;
+
+    border: none;
+    border-radius: 5px;
+
+    color: white;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    margin-top: 5px;
+
+    -webkit-tap-highlight-color: transparent;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.botao-cancelar:active {
+    transform: scale(0.96);
+}
+
+
+/* =====================================
+   POP-UP PIX
+===================================== */
+
+.texto-pix {
+    font-size: 14px;
+    line-height: 1.8;
+    letter-spacing: 1.5px;
+
+    color: var(--texto);
+
+    margin: 15px 0 25px;
+}
+
+.area-qrcode {
+    display: flex;
+    justify-content: center;
+
+    width: 100%;
+
+    margin: 15px 0;
+}
+
+.qrcode-placeholder {
+    width: 210px;
+    height: 210px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: #eee8dc;
+
+    border: 2px dashed #b8a581;
+    border-radius: 5px;
+
+    color: #a98a50;
+    text-align: center;
+}
+
+.qrcode-placeholder span {
+    font-size: 42px;
+    margin-bottom: 8px;
+}
+
+.qrcode-placeholder p {
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.qrcode-placeholder small {
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.imagem-qrcode {
+    width: 210px;
+    height: 210px;
+
+    object-fit: contain;
+
+    display: block;
+    margin: auto;
+}
+
+.titulo-chave {
+    color: var(--dourado);
+
+    font-size: 15px;
+    letter-spacing: 2px;
+
+    margin-top: 15px;
+}
+
+.chave-pix {
+    display: inline-block;
+
+    padding: 13px 15px;
+    margin-top: 12px;
+
+    border: 1px dashed #b8a581;
+    border-radius: 8px;
+
+    color: #776b59;
+
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.nome-pix {
+    margin: 18px 0;
+
+    color: var(--texto);
+
+    font-size: 14px;
+    letter-spacing: 1.5px;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE - CELULARES
+===================================== */
+
+@media (max-width: 480px) {
+
+    .pagina {
+        padding: 0;
+    }
+
+    .convite {
+        width: 100%;
+        max-width: 430px;
+
+        min-height: 1450px;
+
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    /* Molduras centralizadas e iguais */
+
+    .ornamento-superior,
+    .ornamento-inferior {
+        width: 100%;
+        max-width: 360px;
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .ornamento-superior {
+        margin-top: 5px;
+        margin-bottom: 15px;
+    }
+
+    .ornamento-inferior {
+        margin-top: 15px;
+        margin-bottom: 5px;
+    }
+
+    /* Cabeçalho */
+
+    .cabecalho {
+        min-height: 290px;
+    }
+
+    .moldura-nomes {
+        width: 100%;
+    }
+
+    .cabecalho h1 {
+        width: 85%;
+        font-size: clamp(2.7rem, 10vw, 3.5rem);
+    }
+
+    /* Rodapé */
+
+    .rodape {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    /* Formulário */
+
+    .campo-formulario label {
+        font-size: 14px;
+    }
+
+    .campo-formulario input,
+    .campo-formulario select {
+        font-size: 13px;
+        min-height: 52px;
+    }
+
+    /* QR Code */
+
+    .qrcode-placeholder {
+        width: 190px;
+        height: 190px;
+    }
+
+    .imagem-qrcode {
+        width: 190px;
+        height: 190px;
+    }
+
+    /* Modal */
+
+    .modal-local {
+        padding: 12px;
+    }
+
+    .conteudo-modal {
+        padding: 25px 18px;
+    }
+
+    .conteudo-modal h2 {
+        font-size: 39px;
+    }
+
+    .nome-estabelecimento {
+        font-size: 12px;
+    }
+
+    .mapa {
+        height: 290px;
+    }
+
+}
+
+
+/* =====================================
+   TELAS MUITO PEQUENAS
+===================================== */
+
+@media (max-width: 360px) {
+
+    .convite {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .cabecalho h1 {
+        font-size: 49px;
+    }
+
+    .data {
+        font-size: 26px;
+    }
+
+    .contador {
+        gap: 12px;
+    }
+
+    .ornamento-superior,
+    .ornamento-inferior {
+        width: 100%;
+        max-width: 312px;
+    }
+
+}
+
+
+/* =====================================
+   MODAL EM TELAS BAIXAS
+===================================== */
+
+@media (max-height: 650px) {
+
+    .modal-local {
+        align-items: flex-start;
+    }
+
+    .conteudo-modal {
+        margin: auto 0;
+    }
+
+}
+
+
+/* =====================================
+   ACESSIBILIDADE
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .item-interacao,
+    .item-interacao .icone,
+    .modal-local,
+    .conteudo-modal,
+    .botao-rota,
+    .botao-voltar,
+    .botao-cancelar {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+
+/* =====================================
+   AJUSTE DO TOPO NO CELULAR
+===================================== */
+
+@media (max-width: 500px) {
+
+    .pagina {
+        padding: 0;
+    }
+
+    .convite {
+        padding-top: 5px;
+    }
+
+    .ornamento-superior {
+        margin-top: 0;
+        margin-bottom: 10px;
+    }
+
+}
+
+
+/* =====================================
+   BOTÃO COPIAR PIX
+===================================== */
+
+.botao-copiar-pix {
+    display: block;
+    width: 100%;
+
+    margin-top: 18px;
+    padding: 16px 12px;
+
+    background: #ad8449;
+    border: 1px solid #ad8449;
+    border-radius: 6px;
+
+    color: #fffaf0;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: background 0.3s ease,
+                transform 0.2s ease,
+                box-shadow 0.3s ease;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+.botao-copiar-pix:active {
+    transform: scale(0.97);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .botao-copiar-pix:hover {
+        background: #8f6938;
+        box-shadow: 0 5px 15px #ad844950;
+    }
+}
+
+.mensagem-copia-pix {
+    min-height: 22px;
+    margin-top: 12px;
+
+    color: #8f7547;
+    font-size: 13px;
+    text-align: center;
+    letter-spacing: 1px;
+}
